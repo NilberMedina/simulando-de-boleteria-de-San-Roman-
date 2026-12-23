@@ -1,0 +1,7 @@
+RESULTADOS DE EJEMPLO; NO SON REGISTROS DE SAN ROMÁN
+n=1000; semilla=230; Triangular(1.0, 3.0, 8.0) minutos
+Llegadas auxiliares: Exponencial(lambda=0.5/min); media=2.0 min (supuesto)
+Aceptación-rechazo: propuestas=1934; aceptados=1000; tasa=0.5171
+Chi-cuadrado: clases=8; observadas=[135, 118, 117, 131, 136, 120, 106, 137]; esperada por clase=125.0; estadístico=7.2000; crítico df=7, alfa=.05: 14.067
+Kolmogórov-Smirnov: D=0.0195; crítico aproximado alfa=.05: 0.0430
+Mezcla: complejas=285 (28.5%); sencillas=715 (71.5%)
